@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Le Clair — experience lingerie</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,600;1,300;1,400&family=Montserrat:wght@300;400;500&display=swap" rel="stylesheet" />
+  <style>
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      font-family: 'Montserrat', sans-serif;
+      min-height: 100vh;
+      background: #f5f5f5;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      padding: 2.5rem 1.5rem 3rem;
+    }
+    .lc-logo {
+      font-family: 'Cormorant Garamond', serif;
+      font-size: 36px;
+      font-weight: 400;
+      letter-spacing: 0.12em;
+      color: #111;
+      margin: 0;
+      line-height: 1;
+    }
+    .lc-tagline {
+      font-family: 'Cormorant Garamond', serif;
+      font-style: italic;
+      font-weight: 300;
+      font-size: 14px;
+      color: #888;
+      letter-spacing: 0.04em;
+      margin: 4px 0 0;
+    }
+    .lc-divider {
+      width: 40px;
+      height: 0.5px;
+      background: #aaa;
+      margin: 1.5rem 0;
+      opacity: 0.4;
+    }
+    .lc-links {
+      width: 100%;
+      max-width: 420px;
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+    }
+    .lc-btn {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      width: 100%;
+      padding: 14px 20px;
+      border: 0.5px solid #ddd;
+      border-radius: 2px;
+      background: #fff;
+      color: #111;
+      font-family: 'Montserrat', sans-serif;
+      font-size: 12px;
+      font-weight: 400;
+      letter-spacing: 0.12em;
+      text-transform: uppercase;
+      cursor: pointer;
+      transition: background 0.2s, border-color 0.2s;
+      text-decoration: none;
+    }
+    .lc-btn:hover { background: #f9f9f9; border-color: #bbb; }
+    .lc-btn.primary {
+      background: #111;
+      color: #fff;
+      border-color: #111;
+    }
+    .lc-btn.primary:hover { opacity: 0.85; }
+    .lc-emoji { font-size: 16px; flex-shrink: 0; }
+    .lc-btn-text { flex: 1; }
+    .lc-btn-sub {
+      font-size: 10px;
+      letter-spacing: 0.06em;
+      opacity: 0.6;
+      font-weight: 300;
+      margin-top: 2px;
+      display: block;
+      text-transform: none;
+    }
+    .lc-btn.primary .lc-btn-sub { opacity: 0.75; }
+    .lc-arr { font-size: 18px; opacity: 0.4; }
+    .lc-btn.primary .lc-arr { opacity: 0.6; }
+    .lc-social {
+      margin-top: 2rem;
+      font-size: 11px;
+      letter-spacing: 0.1em;
+      color: #bbb;
+      text-transform: uppercase;
+    }
+  </style>
+</head>
+<body>
+
+  <p class="lc-logo">LE CLAIR</p>
+  <p class="lc-tagline">experience lingerie</p>
+  <div class="lc-divider"></div>
+
+  <div class="lc-links">
+
+    <a class="lc-btn primary" href="https://leclairlingerie.com.br" target="_blank" rel="noopener">
+      <span class="lc-emoji">🛍️</span>
+      <span class="lc-btn-text">
+        Site Oficial
+        <span class="lc-btn-sub">compre aqui · enviamos para todo o brasil</span>
+      </span>
+      <span class="lc-arr">›</span>
+    </a>
+
+    <a class="lc-btn" href="https://chat.whatsapp.com/D8JKhTf6umzFxySUfdkzWC" target="_blank" rel="noopener">
+      <span class="lc-emoji">✨</span>
+      <span class="lc-btn-text">
+        Grupo VIP Le Clair
+        <span class="lc-btn-sub">ofertas exclusivas · lançamentos · sorteios</span>
+      </span>
+      <span class="lc-arr">›</span>
+    </a>
+
+    <a class="lc-btn" href="https://wa.me/5569993080646" target="_blank" rel="noopener">
+      <span class="lc-emoji">📍</span>
+      <span class="lc-btn-text">
+        Peças disponíveis em Rondônia
+        <span class="lc-btn-sub">peças a pronta entrega · fale com a mônica</span>
+      </span>
+      <span class="lc-arr">›</span>
+    </a>
+
+    <a class="lc-btn" href="https://wa.me/5569993080646" target="_blank" rel="noopener">
+      <span class="lc-emoji">💬</span>
+      <span class="lc-btn-text">
+        Fale Conosco
+        <span class="lc-btn-sub">dúvidas? atendimento via whatsapp</span>
+      </span>
+      <span class="lc-arr">›</span>
+    </a>
+
+  </div>
+
+  <p class="lc-social">@le.clair · leclairlingerie.com.br</p>
+
+</body>
+</html>
